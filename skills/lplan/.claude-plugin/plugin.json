@@ -1,0 +1,10 @@
+{
+  "name": "lplan",
+  "version": "1.0.0",
+  "description": "Lucas plan: align on what to build and how before any code changes. Research the codebase, then present each design choice as a numbered proposal with a collapsed background section (rationale plus lettered alternatives). The user accepts, redirects, or says implement.",
+  "author": {
+    "name": "Lucas Meijer"
+  },
+  "homepage": "https://github.com/lucasmeijer/llvm-rewrite/tree/main/.agents/skills/lplan",
+  "skills": ["./"]
+}
