@@ -1,0 +1,10 @@
+{
+  "name": "lplan",
+  "version": "1.0.0",
+  "description": "Lucas Meijer's lplan: align with the agent on a plan through numbered proposals instead of questions. Rationale and lettered alternatives stay folded away until you want them, and terse replies like '3b' or 'accept, but I don't know about 4' drive each round.",
+  "author": {
+    "name": "Lucas Meijer",
+    "url": "https://github.com/lucasmeijer"
+  },
+  "skills": ["./"]
+}

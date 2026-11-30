@@ -63,6 +63,15 @@
       "repository": "https://github.com/otrofimo/claude-skills",
       "license": "MIT",
       "keywords": ["rails", "ruby", "testing", "property-based-testing", "pbt", "rspec"]
+    },
+    {
+      "name": "lplan",
+      "description": "Lucas Meijer's lplan: align with the agent on a plan through numbered proposals instead of questions. Rationale and lettered alternatives stay folded away until you want them, and terse replies like '3b' or 'accept, but I don't know about 4' drive each round.",
+      "source": "./skills/lplan",
+      "version": "1.0.0",
+      "repository": "https://github.com/otrofimo/claude-skills",
+      "license": "MIT",
+      "keywords": ["planning", "proposals", "alignment", "decisions", "lplan"]
     }
   ]
 }
