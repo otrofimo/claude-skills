@@ -1,0 +1,11 @@
+{
+  "name": "constraint-loop",
+  "version": "0.1.0",
+  "description": "Theory of Constraints for workflows with AI agents: measure the flow, find the one constraint, exploit it, cap work in progress, then delete, simplify or add capacity in that order. Includes Little's Law and Kingman's formula.",
+  "author": {
+    "name": "otrofimo"
+  },
+  "skills": [
+    "./"
+  ]
+}

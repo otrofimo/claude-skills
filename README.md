@@ -14,6 +14,9 @@ A collection of skills for [Claude Code](https://docs.anthropic.com/en/docs/clau
 | [Picasso Bull](skills/picasso/) | `/picasso` | Progressive code refinement through deliberate waves, inspired by Picasso's Bull lithograph series. Wave 1 makes behavior and invariants explicit; later waves remove non-essential complexity while preserving them. |
 | [Rails PBT](skills/rails-pbt/) | `/rails-pbt` | Property-based tests for Rails with the `pbt` gem. Ranks targets by blast radius, writes a property catalog for human review, then generates plain RSpec property specs from eight recipes and triages the failures. |
 | [lplan](skills/lplan/) | `/lplan` | Lucas Meijer's planning skill: the agent writes every choice as a numbered proposal, with rationale and alternatives folded away. Reply tersely (`accept`, `3b`, `implement`) instead of answering one question at a time. |
+| [Four Bounds](skills/four-bounds/) | `/four-bounds` | Diagnose why an agent can't do a task: intelligence, context, efficiency or throughput. One test per bound, one fix per diagnosis, and a version the agent runs on itself after two failed attempts. |
+| [Constraint Loop](skills/constraint-loop/) | `/constraint-loop` | Theory of Constraints for agent workflows: measure the flow, find the one constraint, exploit, cap WIP, then delete before you optimize. For when more agents did not mean faster delivery. |
+| [Leverage Points](skills/leverage-points/) | `/leverage-points` | Rank changes to an agent system on Meadows' twelve leverage points and climb from parameter tuning toward information flows, feedback loops, rules and goals. |
 
 ## Installation
 
@@ -32,6 +35,9 @@ A collection of skills for [Claude Code](https://docs.anthropic.com/en/docs/clau
 /plugin install picasso@claude-skills
 /plugin install rails-pbt@claude-skills
 /plugin install lplan@claude-skills
+/plugin install four-bounds@claude-skills
+/plugin install constraint-loop@claude-skills
+/plugin install leverage-points@claude-skills
 ```
 
 ### Uninstalling
@@ -46,6 +52,9 @@ A collection of skills for [Claude Code](https://docs.anthropic.com/en/docs/clau
 /plugin uninstall picasso@claude-skills
 /plugin uninstall rails-pbt@claude-skills
 /plugin uninstall lplan@claude-skills
+/plugin uninstall four-bounds@claude-skills
+/plugin uninstall constraint-loop@claude-skills
+/plugin uninstall leverage-points@claude-skills
 
 # Remove the marketplace (optional)
 /plugin marketplace remove otrofimo/claude-skills
@@ -65,6 +74,9 @@ cp -r claude-skills/skills/cognitive-mesh ~/.claude/skills/
 cp -r claude-skills/skills/picasso ~/.claude/skills/
 cp -r claude-skills/skills/rails-pbt ~/.claude/skills/
 cp -r claude-skills/skills/lplan ~/.claude/skills/
+cp -r claude-skills/skills/four-bounds ~/.claude/skills/
+cp -r claude-skills/skills/constraint-loop ~/.claude/skills/
+cp -r claude-skills/skills/leverage-points ~/.claude/skills/
 ```
 
 ## License
