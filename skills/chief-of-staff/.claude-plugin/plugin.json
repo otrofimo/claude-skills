@@ -1,0 +1,9 @@
+{
+  "name": "chief-of-staff",
+  "version": "0.1.0",
+  "description": "A chief of staff for one principal: takes in work, delegates to other agents, keeps a queue and run ledger with enforced WIP limits, and brings the principal only decision-ready items. Gives the agent state, authority and limits, and leaves the method to it.",
+  "author": {
+    "name": "otrofimo"
+  },
+  "skills": ["./"]
+}

@@ -1,7 +1,7 @@
 {
   "name": "four-bounds",
-  "version": "0.1.0",
-  "description": "Diagnose why an AI agent cannot do a task: sort the failure into one of four bounds (intelligence, context, efficiency, throughput) with a test that tells them apart, then apply the fix that matches. From swyx's 'The Case for AI Systems Engineering'.",
+  "version": "0.2.0",
+  "description": "Name why an AI agent cannot do a task: intelligence, context, efficiency or throughput, with the question that separates each pair. From swyx's 'The Case for AI Systems Engineering'.",
   "author": {
     "name": "otrofimo"
   },

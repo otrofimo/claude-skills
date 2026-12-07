@@ -75,30 +75,39 @@
     },
     {
       "name": "four-bounds",
-      "description": "Diagnose why an AI agent cannot do a task: sort the failure into one of four bounds (intelligence, context, efficiency, throughput) with a test that tells them apart, then apply the fix that matches. From swyx's 'The Case for AI Systems Engineering'.",
+      "description": "Name why an AI agent cannot do a task: intelligence, context, efficiency or throughput, with the question that separates each pair. From swyx's 'The Case for AI Systems Engineering'.",
       "source": "./skills/four-bounds",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "repository": "https://github.com/otrofimo/claude-skills",
       "license": "MIT",
       "keywords": ["agents", "diagnosis", "bottleneck", "ai-engineering", "systems-thinking"]
     },
     {
       "name": "constraint-loop",
-      "description": "Theory of Constraints for workflows with AI agents: measure the flow, find the one constraint, exploit it, cap work in progress, then delete, simplify or add capacity in that order. Includes Little's Law and Kingman's formula.",
+      "description": "Theory of Constraints for workflows with AI agents: the constraint is where work piles up, most constraints are policies, more work in progress means longer cycle time, and delete before you optimize.",
       "source": "./skills/constraint-loop",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "repository": "https://github.com/otrofimo/claude-skills",
       "license": "MIT",
       "keywords": ["agents", "theory-of-constraints", "bottleneck", "workflow", "wip", "systems-thinking"]
     },
     {
       "name": "leverage-points",
-      "description": "Rank changes to an AI agent system on Donella Meadows' twelve leverage points and climb toward information flows, feedback loops, rules and goals instead of tuning parameters. Includes the hallway-meter check for what the agent can see about its own results.",
+      "description": "Donella Meadows' twelve leverage points translated for AI agent systems, with the hallway-meter question: can the agent see the consequence of a decision when it makes it?",
       "source": "./skills/leverage-points",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "repository": "https://github.com/otrofimo/claude-skills",
       "license": "MIT",
       "keywords": ["agents", "systems-thinking", "feedback-loops", "leverage", "harness", "ai-engineering"]
+    },
+    {
+      "name": "chief-of-staff",
+      "description": "A chief of staff for one principal: takes in work, delegates to other agents, keeps a queue and run ledger with enforced WIP limits, and brings the principal only decision-ready items. Gives the agent state, authority and limits, and leaves the method to it.",
+      "source": "./skills/chief-of-staff",
+      "version": "0.1.0",
+      "repository": "https://github.com/otrofimo/claude-skills",
+      "license": "MIT",
+      "keywords": ["agents", "chief-of-staff", "delegation", "orchestration", "wip", "theory-of-constraints"]
     }
   ]
 }

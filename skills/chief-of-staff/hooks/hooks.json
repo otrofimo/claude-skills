@@ -1,0 +1,16 @@
+{
+  "description": "Shows the chief of staff its own flow at session start, when a .cos/ directory exists.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "[ -d \"${COS_DIR:-.cos}\" ] && python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/cos.py\" flow --items || true",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

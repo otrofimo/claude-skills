@@ -1,7 +1,7 @@
 {
   "name": "leverage-points",
-  "version": "0.1.0",
-  "description": "Rank changes to an AI agent system on Donella Meadows' twelve leverage points and climb toward information flows, feedback loops, rules and goals instead of tuning parameters. Includes the hallway-meter check for what the agent can see about its own results.",
+  "version": "0.2.0",
+  "description": "Donella Meadows' twelve leverage points translated for AI agent systems, with the hallway-meter question: can the agent see the consequence of a decision when it makes it?",
   "author": {
     "name": "otrofimo"
   },
